@@ -71,13 +71,3 @@ The app has not run on a phone yet. Check on the team's phones: the dashboard
 opens with mobile data on, the help page appears and recovers when the ESP32 is
 switched off and on, crop forms work with the keyboard open, and Download CSV
 saves a file that opens in a spreadsheet app.
-
-Version 1.1 (photos), also not run on a phone yet:
-- **Take photo** opens the camera, and after the shot the photo shows in the form.
-  Try two camera apps if the phone has them.
-- **Choose photo** opens the gallery; cancelling it leaves the form as it was,
-  and the buttons still work afterwards.
-- Save a record with a photo, then check the SD card on a laptop: `/crop/photos/`
-  has the original and `_compressed.jpg`.
-- **Save original** in the photo view saves the full photo on the phone.
-- Android's Back button closes an open sheet or photo before it leaves the app.
